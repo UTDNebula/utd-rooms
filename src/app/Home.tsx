@@ -8,8 +8,8 @@ import dayjs, { Dayjs } from 'dayjs';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import React, { useState, useTransition } from 'react';
-import Background from '@/../public/background.png';
 import NebulaLogo from '@nebula-library/components/logos/NebulaLogo';
+import Background from '@/../public/background.png';
 import {
   defaultEndTime,
   defaultStartTime,

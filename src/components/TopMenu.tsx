@@ -5,9 +5,9 @@ import { IconButton, Snackbar, TextField, Tooltip } from '@mui/material';
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
+import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
 import Background from '@/../public/background.png';
 import Disclaimer from '@/components/Disclaimer';
-import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
 
 /**
  * Props type used by the TopMenu component
