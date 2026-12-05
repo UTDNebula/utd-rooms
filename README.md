@@ -35,6 +35,12 @@ pnpm install
 pnpm dev
 ```
 
+### Nebula Library
+
+When working in the `src/nebula-library` folder, you are working in a shared component library that is part of a nested Git repository.
+
+To contribute to this folder, see the [Nebula Library documentation](./src/nebula-library/docs/Contributing.md)
+
 ### Documentation
 
 For any work on the results table see the SyncFusion [Schedule documentation](https://ej2.syncfusion.com/react/documentation/schedule/getting-started) and [API documentation](https://helpej2.syncfusion.com/react/documentation/api/schedule/).

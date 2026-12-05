@@ -1,13 +1,13 @@
 'use client';
 
-import Background from '@/../public/background.png';
-import Disclaimer from '@/components/Disclaimer';
-import { UTDRoomsLogoStandalone } from '@/components/UTDRoomsLogo';
 import { Share } from '@mui/icons-material';
 import { IconButton, Snackbar, TextField, Tooltip } from '@mui/material';
 import Image from 'next/image';
 import Link from 'next/link';
 import React, { useState } from 'react';
+import RoomsLogoStandalone from '@nebula-library/components/logos/RoomsLogo';
+import Background from '@/../public/background.png';
+import Disclaimer from '@/components/Disclaimer';
 
 /**
  * Props type used by the TopMenu component
@@ -71,7 +71,7 @@ export default function TopMenu(props: Props) {
           className="font-display flex gap-2 items-center select-none text-haiti dark:text-white py-2"
         >
           <div className="flex flex-row items-center">
-            <UTDRoomsLogoStandalone className="h-10 w-auto fill-haiti dark:fill-white" />
+            <RoomsLogoStandalone className="h-10 w-auto fill-haiti dark:fill-white" />
           </div>
           <div className="flex flex-col max-sm:hidden">
             <span className="whitespace-nowrap text-lg md:text-xl font-bold leading-5">

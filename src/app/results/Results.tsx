@@ -1,5 +1,7 @@
 'use client';
 
+import { useSearchParams } from 'next/navigation';
+import React, { useState } from 'react';
 import Filters from '@/components/Filters';
 import Footer from '@/components/Footer';
 import ResultsTable from '@/components/ResultsTable';
@@ -13,8 +15,6 @@ import type {
 } from '@/types/Events';
 import type { GenericFetchedData } from '@/types/GenericFetchedData';
 import type { Rooms } from '@/types/Rooms';
-import { useSearchParams } from 'next/navigation';
-import React, { useState } from 'react';
 
 interface Props {
   date: string;

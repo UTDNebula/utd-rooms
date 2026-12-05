@@ -1,8 +1,5 @@
 'use client';
 
-import buildingNames, { excludedBuildings } from '@/lib/buildingInfo';
-import { snapTime, validTime } from '@/lib/timeUtils';
-import type { Rooms } from '@/types/Rooms';
 import {
   Checkbox,
   CircularProgress,
@@ -21,6 +18,9 @@ import { TimePicker } from '@mui/x-date-pickers/TimePicker';
 import dayjs, { type Dayjs } from 'dayjs';
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 import React, { useEffect, useRef, useState } from 'react';
+import buildingNames, { excludedBuildings } from '@/lib/buildingInfo';
+import { snapTime, validTime } from '@/lib/timeUtils';
+import type { Rooms } from '@/types/Rooms';
 
 export function LoadingFilters() {
   return (

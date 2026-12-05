@@ -1,0 +1,8 @@
+packages:
+  - '.'
+  - 'src/nebula-library'
+allowBuilds:
+  '@parcel/watcher': true
+  '@sentry/cli': true
+  core-js-pure: true
+  sharp: true

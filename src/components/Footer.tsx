@@ -1,5 +1,10 @@
 'use client';
 
+import { Tooltip } from '@mui/material';
+import Image from 'next/image';
+import Link from 'next/link';
+import NebulaLogo from '@nebula-library/components/logos/NebulaLogo';
+import { RoomsLogoCombination } from '@nebula-library/components/logos/RoomsLogo';
 import DarkArrow from '@/../public/arrow-black.svg';
 import LightArrow from '@/../public/arrow-white.svg';
 import DarkGitHub from '@/../public/github-black.svg';
@@ -10,11 +15,6 @@ import DarkDiscord from '@/../public/join-discord-black.svg';
 import LightDiscord from '@/../public/join-discord-white.svg';
 import DarkLinkedin from '@/../public/linkedin-black.svg';
 import LightLinkedin from '@/../public/linkedin-white.svg';
-import { Tooltip } from '@mui/material';
-import Image from 'next/image';
-import Link from 'next/link';
-import NebulaLogo from './NebulaLogo';
-import { UTDRoomsLogoCombination } from './UTDRoomsLogo';
 
 /**
  * Contact logo that displays a light and dark version based on the current theme
@@ -188,7 +188,7 @@ export default function Footer() {
       <div className="flex gap-8 justify-between items-center">
         {/* Logo */}
         <div className="font-display flex flex-row items-center gap-6">
-          <UTDRoomsLogoCombination className="h-22 w-auto shrink-0 fill-white dark:fill-haiti" />
+          <RoomsLogoCombination className="h-22 w-auto shrink-0 fill-white dark:fill-haiti" />
           <div className="flex flex-col max-sm:hidden">
             <span className="whitespace-nowrap text-4xl font-bold leading-tight">
               UTD ROOMS

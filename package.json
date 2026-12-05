@@ -27,6 +27,7 @@
     "@syncfusion/ej2-react-schedule": "^33.2.4",
     "dayjs": "^1.11.21",
     "import-in-the-middle": "^3.1.0",
+    "nebula-library": "file:src/nebula-library",
     "next": "^16.2.9",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",

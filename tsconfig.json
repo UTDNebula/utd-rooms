@@ -15,6 +15,7 @@
     "jsx": "react-jsx",
     "incremental": true,
     "paths": {
+      "@nebula-library/*": ["./src/nebula-library/*"],
       "@/*": ["./src/*"]
     },
     "verbatimModuleSyntax": true,
@@ -32,5 +33,5 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts"
   ],
-  "exclude": ["node_modules"]
+  "exclude": ["node_modules", "src/nebula-library"]
 }
