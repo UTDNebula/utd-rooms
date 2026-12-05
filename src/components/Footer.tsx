@@ -1,5 +1,8 @@
 'use client';
 
+import { Tooltip } from '@mui/material';
+import Image from 'next/image';
+import Link from 'next/link';
 import DarkArrow from '@/../public/arrow-black.svg';
 import LightArrow from '@/../public/arrow-white.svg';
 import DarkGitHub from '@/../public/github-black.svg';
@@ -10,9 +13,6 @@ import DarkDiscord from '@/../public/join-discord-black.svg';
 import LightDiscord from '@/../public/join-discord-white.svg';
 import DarkLinkedin from '@/../public/linkedin-black.svg';
 import LightLinkedin from '@/../public/linkedin-white.svg';
-import { Tooltip } from '@mui/material';
-import Image from 'next/image';
-import Link from 'next/link';
 import NebulaLogo from './NebulaLogo';
 import { UTDRoomsLogoCombination } from './UTDRoomsLogo';
 

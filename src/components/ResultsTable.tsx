@@ -1,5 +1,20 @@
 'use client';
 
+import { Alert, Button, Skeleton, Tooltip } from '@mui/material';
+import {
+  Inject,
+  ResourceDirective,
+  ResourcesDirective,
+  ScheduleComponent,
+  TimelineViews,
+  ViewDirective,
+  ViewsDirective,
+} from '@syncfusion/ej2-react-schedule';
+import dayjs, { type Dayjs } from 'dayjs';
+import duration from 'dayjs/plugin/duration';
+import minMax from 'dayjs/plugin/minMax';
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
 import buildingNames, {
   buildingLocationHardcodes,
   buildingMapOverrides,
@@ -23,21 +38,6 @@ import type {
 } from '@/types/Events';
 import type { GenericFetchedData } from '@/types/GenericFetchedData';
 import type { Rooms } from '@/types/Rooms';
-import { Alert, Button, Skeleton, Tooltip } from '@mui/material';
-import {
-  Inject,
-  ResourceDirective,
-  ResourcesDirective,
-  ScheduleComponent,
-  TimelineViews,
-  ViewDirective,
-  ViewsDirective,
-} from '@syncfusion/ej2-react-schedule';
-import dayjs, { type Dayjs } from 'dayjs';
-import duration from 'dayjs/plugin/duration';
-import minMax from 'dayjs/plugin/minMax';
-import Link from 'next/link';
-import { useEffect, useState } from 'react';
 import NoResults from './NoResults';
 
 interface BuildingResource {

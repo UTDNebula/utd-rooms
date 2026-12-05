@@ -1,13 +1,5 @@
 'use client';
 
-import Background from '@/../public/background.png';
-import NebulaLogo from '@/components/NebulaLogo';
-import {
-  defaultEndTime,
-  defaultStartTime,
-  snapTime,
-  validTime,
-} from '@/lib/timeUtils';
 import { Checkbox, CircularProgress, FormControlLabel } from '@mui/material';
 import Button from '@mui/material/Button';
 import { DatePicker } from '@mui/x-date-pickers/DatePicker';
@@ -16,6 +8,14 @@ import dayjs, { Dayjs } from 'dayjs';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import React, { useState, useTransition } from 'react';
+import Background from '@/../public/background.png';
+import NebulaLogo from '@/components/NebulaLogo';
+import {
+  defaultEndTime,
+  defaultStartTime,
+  snapTime,
+  validTime,
+} from '@/lib/timeUtils';
 
 /**
  * Returns the home page with Nebula Branding and search options

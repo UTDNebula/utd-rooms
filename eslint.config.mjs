@@ -16,6 +16,29 @@ const eslintConfig = defineConfig([
     'next-env.d.ts',
     'src/nebula-library/**',
   ]),
+  {
+    rules: {
+      'no-restricted-imports': [
+        'error',
+        {
+          patterns: [
+            // Enforce shorter path alias '@nebula-library/*' instead of '@/nebula-library/*'
+            {
+              group: ['@/nebula-library', '@/nebula-library/*'],
+              message:
+                "Please use the shorter path alias '@nebula-library/*' instead of '@/nebula-library/*'.",
+            },
+            // Disallow relative paths that move up multiple levels
+            {
+              group: ['../../*'],
+              message:
+                'Please use an absolute path reference instead of a relative path that moves up multiple levels.',
+            },
+          ],
+        },
+      ],
+    },
+  },
 ]);
 
 export default eslintConfig;
