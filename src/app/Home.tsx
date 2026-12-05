@@ -9,7 +9,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import React, { useState, useTransition } from 'react';
 import Background from '@/../public/background.png';
-import NebulaLogo from '@/components/NebulaLogo';
+import NebulaLogo from '@nebula-library/components/logos/NebulaLogo';
 import {
   defaultEndTime,
   defaultStartTime,
